@@ -14,7 +14,18 @@ A rough overview of OpenROUTS3D and its features can be found at [IEEEXplore](ht
 - Multiplayer
 - User Study Mode
 - Addon-System
+-
+-
+-
+### Extend OpenROUTS3D framework: Regional traffic simulation coverage for Ingolstadt-Munich area
 
+This extension builds upon Stefan's original OpenROUTS3D work to provide:
+- Simulation scenes for multiple villages and districts in the Ingolstadt region
+- Simulation scenes for areas surrounding Munich
+- Integration of SUMO traffic data with OpenStreetMap geographic data
+- Bug fixes for PhysX mesh collider creation with short road segments
+- Enhanced error handling in SumoStreetImporter.cs for robust SUMO-Unity integration
+- typical error while generating .net.xml is due to collidation oof street co-ordinates and this work is done on sumo  1.5
 ### Installation + Execution
 
 Clone the repository and import it into the Unity-Editor.
