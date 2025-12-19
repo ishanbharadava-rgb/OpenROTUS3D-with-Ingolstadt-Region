@@ -25,7 +25,7 @@ This extension builds upon Stefan's original OpenROUTS3D work to provide:
 - Integration of SUMO traffic data with OpenStreetMap geographic data
 - Bug fixes for PhysX mesh collider creation with short road segments
 - Enhanced error handling in SumoStreetImporter.cs for robust SUMO-Unity integration
-- typical error while generating .net.xml is due to collidation oof street co-ordinates and this work is done on sumo  1.5
+- typical error while generating .net.xml is due to collidation of street co-ordinates and this work is done on sumo  1.5
 ### Installation + Execution
 
 Clone the repository and import it into the Unity-Editor.
