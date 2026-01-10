@@ -14,9 +14,7 @@ A rough overview of OpenROUTS3D and its features can be found at [IEEEXplore](ht
 - Multiplayer
 - User Study Mode
 - Addon-System
--
--
--
+
 ### Extend OpenROUTS3D framework: Regional traffic simulation coverage for Ingolstadt-Munich area
 
 This extension builds upon Stefan's original OpenROUTS3D work to provide:
@@ -25,17 +23,17 @@ This extension builds upon Stefan's original OpenROUTS3D work to provide:
 - Integration of SUMO traffic data with OpenStreetMap geographic data
 - Bug fixes for PhysX mesh collider creation with short road segments
 - Enhanced error handling in SumoStreetImporter.cs for robust SUMO-Unity integration
-- typical error while generating .net.xml is due to collidation of street co-ordinates and this work is done on sumo  1.5
+- typical error while generating .net.xml is due to collidation of street co-ordinates.
 ### Installation + Execution
 
-Clone the repository and import it into the Unity-Editor.
+Clone the repository and put it in your device's disk 
+import it into the Unity Hub (choose Option- Add -> Add Project from Disk).
 When errors occur, please clear the console and check if the packagemanager is included (Window -> Package Mangager).
 If that's not the case, close the Unity-Editor and delete the file "manifest.json" in the directory packages in your project directory. 
 Start the Unity-Editor again.
 
-Now you should be able to Build and Run the software.
-
-If you want to use the features of Simulation of Urban MObility ([SUMO](https://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/)), install Version 1.5. After the installation you may need to **restart** your PC.
+Instruction for SUMO :
+If you want to use the features of Simulation of Urban MObility ([SUMO](https://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/)), install Version 1.5. After the installation, you may need to **restart** your PC.
 
 #### Input-Configuration
 
@@ -54,7 +52,17 @@ If you want to use the features of Simulation of Urban MObility ([SUMO](https://
 ````
 Set axis and buttons of Controllers the correct way.
     
-You can use e.g. the XBOX controller preset which you can load at Edit/Project Settings/Input Manager/Select Preset/"Choose your fitting preset or create a new one"
+For Logitech G29 steering wheels and pedals: Use the Setup in ps3 mode.
+
+### Hardware Requirements :
+Mouse and Keyboard as the primary control device.
+Steering Wheel and Pedals as a secondary control device,
+CPU must have a GPU in order to execute the tasks
+
+### Software Requirements
+Unity 3D : Version (2019.4.0f1)
+Sumo : Version 1.5 (updated version may not work ideal with older map setup)
+
 
 
 #### Fixes to known issues
@@ -70,37 +78,23 @@ Other maps might not be created correctly and need adjustment by hand.
        		SUMOConnectionScripts.SumoUnityConnection.FixedUpdate () (at Assets/Scripts/SUMOConnectionScripts/SumoUnityConnection.cs:256)
 
 **Fix:** SUMO is not installed or configured properly.
-OpenROUTS3D should run without it, but will not display any remote vehicles or traffic lights.
+OpenROUTS3D should run without it, but will not display any remote vehicles.
 
 ### General Usage 
 See Wiki for Tutorials on How-To use the Simulator (TBD).
 
-### Authors
-This software is developed by a Team as shown in the [AUTHORS](AUTHORS.md) file.
-
+### Maintanance
 Development and Maintenance is coordinated by the [Car2X-Team](https://www.thi.de/en/research/carissma/laboratories/car2x-laboratory) at Technische Hochschule Ingolstadt.
-(Project Maintainer: [Stefan Neumeier](https://www.thi.de/en/carissma/personnel/stefan-neumeier-msc))
+(Project Maintainer: [Prof. Dr. Andreas Festag (Andreas.Festag@thi.de))
+Ishan Bharadava (isb7424@thi.de)
+
 
 ### License
 OpenROUTS3D is licensed under the terms of the GNU GPL; either version 3,
 or (at your option) any later version.
 See [LICENSE](LICENSE) file for more information.
 
-### Citations
-If using the simulator, please cite as:
-````
-@INPROCEEDINGS{2019OpenROUTS3D,
-	author		=	{S. {Neumeier} and M. {H\oepp} and C. {Facchi}},
-	booktitle	=	{2019 IEEE International Conference on Connected Vehicles and Expo (ICCVE)},
-	title		=	{Yet Another Driving Simulator OpenROUTS3D: The Driving Simulator for Teleoperated Driving},
-	year		=	{2019},
-	pages		=	{1-6},
-	address     =   {Graz, AUT},
-	doi			=	{10.1109/ICCVE45908.2019.8965037},
-	ISSN		=	{2378-1289},
-	month		=	{Nov}
-}
-````
+
 
 ### Contribution
 Contribution is easy.
